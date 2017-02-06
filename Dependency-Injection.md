@@ -1,3 +1,12 @@
+##Coupling
+* Relationship among modules
+* Relationship among classes
+
+###Types of Coupling
+* Not coupled - Mostly not solving much of business problem. Changes in once classhas no relevence in other class.
+* Tightly coupled - Changes in one class costs other class to change as well.
+* Loosely Coupled - Two classes are related but changes in one don't have impact on other. 
+
 ###IoC
 * IoC is a mechanism where objects define their dependencies, that is, the objects they work together. The container/spring injects those dependencies after creation of beans. This is inverse of regular process & hence called Inversion of Control. This is same as dependency injection. 
 
@@ -6,15 +15,11 @@
 3. So, there needs to be a mechanism to connecting classes (dependency).
 4. Dependency between classes was solved by making dependency class member of dependent class.
 5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
-
-###Types of Coupling
-* Not coupled - Changes in once classhas no relevence in other class.
-* Tightly coupled - Changes in one class costs other class to change as well.
-* Loosely Coupled - Two classes are related but changes in one don't have impact on other. 
+6. Changes in one impacts the other
 
 ##Terms
-* Dependent Class - e.g. CarShowroom, The class which is dependent on dependency class
-* Dependency Class - e.g. Car, The class which is being dependent on.
+* **Dependent Class** - e.g. CarShowroom, The class which is dependent on dependency class
+* **Dependency Class **- e.g. Car, The class which is being dependent on.
 
 ### Definations
 * Beans - Object of a POJO classes.
@@ -31,7 +36,7 @@
 ### What Spring provides ?
 * It takes the responsibility of object creation & entire life-cycle.
 * It creates both dependent class objects & dependency class objects.
-* It wires/develops the responsibility of correcting objects/beans of different classes.
+* It wires/develops the responsibility of connecting objects/beans of different classes.
  
 * ApplicationContext - Using this interface, application can request spring framework to create objects. 
 * AnnotationConfigApplicationContext - Implementation class
