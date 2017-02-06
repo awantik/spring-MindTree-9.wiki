@@ -53,6 +53,7 @@
 
 ###ApplicationContext
 * This is an interface provided by Spring Framework.
+* Application talk to Spring framework using this.
 * The main purpose of application context is to provide configuration to the spring application.
 * There are many implementation of this interface
   - AbstractApplicationContext
@@ -71,7 +72,7 @@
 * Named Beans - beans created with name  @Bean(name="bata2"). This is used in wiring by name.
  
 ###Scope
-* Singleton/Default - On every getbean, it returns reference of the same object.  
+* Singleton/Default - On every getbean(), it returns reference of the same object.  
 * Propotype - On every getbean, it returns reference of new object. The bean is created during getContext.
 * Request - The bean with @Request scope is alive in the lifetime request message only.
 * Session - The bean with @Session scope is alive in the lifetime request message only.
