@@ -19,7 +19,7 @@
 
 ##Terms
 * **Dependent Class** - e.g. CarShowroom, The class which is dependent on dependency class
-* **Dependency Class **- e.g. Car, The class which is being dependent on.
+* **Dependency Class** - e.g. Car, The class which is being dependent on.
 
 ### Definations
 * Beans - Object of a POJO classes.
