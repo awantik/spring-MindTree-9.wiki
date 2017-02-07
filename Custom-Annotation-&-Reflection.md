@@ -39,3 +39,5 @@ Use it on class to get class annotation & on method to get method annotation. Ca
 ###getMethod("methodname")
 Checks whether method is present in class & returns method object if it is.  
  
+#Exercises
+* Try to create annotations - MyBean,BigBean. If a class is annotated with @MyBean, create an object. If a class is annotated with @BigBean create an array of objects.
