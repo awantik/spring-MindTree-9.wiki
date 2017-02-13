@@ -117,6 +117,8 @@ An object of ModelAndView that is created in controller & populated with view-na
 A model or modelMap object reference is passed down from Dispatcher Servlet to controller. Controller adds model-name & model-data to model/modelMap objects. Since, the reference was passed from DS, this information is directly available to DS. And, only view-name is returned in this case to DS. So, similar to ModelAndView both model & view is available to DS. 
 
 ###Static Content
+Any static html page can be kept in 'WebContent/resources/html/' location & the url of the image should be 'html/home.html'
+Any image should have path as '<img src="<c:url value="/resources/img/pic.png" />" />. It will try to find image in 'WebContent/resources'
 
      <!-- Static contents lookup -->
      <mvc:resources mapping="/html/**" location="/resources/html/" />
@@ -124,5 +126,7 @@ A model or modelMap object reference is passed down from Dispatcher Servlet to c
     
 
 ##Forms in SpringMVC
+    
+    <form:form method="POST" action="/spring-mvc-demo/student/addStudent" commandName="s">
 
-###Mo  
+commandName="s" -> The controller created an object of Student class & passed it using ModelAndView 
