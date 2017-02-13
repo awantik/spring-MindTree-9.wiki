@@ -1,7 +1,7 @@
 #Course for 24 hours 
-* Spring DI
-* Spring AOP 
-* Custom Annotation & Reflection 
+* Spring DI _Done_
+* Spring AOP _
+* Custom Annotation & Reflection _Done_
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload 
 * Spring MVC - File Upload 
 * Junit & Spring JUnit  <Spring JUnit>
