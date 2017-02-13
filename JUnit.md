@@ -39,6 +39,7 @@ This function will be executed after every test case of class
 * Number of objects that get created for this case is same as number of elements in collection. This is done by parameterized class.
 * The test case will be executed as many number of times collection elements are there
 * Creates separate objects for each parameters so, information propagation won't happen between test cases.
+* From the collection, JUnit uses the data for constructors to create objects of our class.
 
 ##@RunWith
 When a class is annotated with RunWith or extends a class with @RunWith, JUnit will invoke associated class to run test cases.
