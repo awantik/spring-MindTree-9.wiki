@@ -116,6 +116,13 @@ An object of ModelAndView that is created in controller & populated with view-na
 ###Model and ModelMap
 A model or modelMap object reference is passed down from Dispatcher Servlet to controller. Controller adds model-name & model-data to model/modelMap objects. Since, the reference was passed from DS, this information is directly available to DS. And, only view-name is returned in this case to DS. So, similar to ModelAndView both model & view is available to DS. 
 
+###Static Content
+
+     <!-- Static contents lookup -->
+     <mvc:resources mapping="/html/**" location="/resources/html/" />
+     <mvc:resources mapping="/resources/**" location="/resources/"/>
+    
+
 ##Forms in SpringMVC
 
 ###Mo  
