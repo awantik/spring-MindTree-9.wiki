@@ -7,9 +7,9 @@
 * Junit & Spring JUnit  <Spring JUnit> _Done_
 * Spring Hibernate-MVC Project 
 * Logging _Done_
-* Spring Boot MVC 
+* Spring Boot MVC _Done_
 * Spring Boot MVC with JSP 
-* Spring Schedular, Batch 
+* Spring Schedular, Batch _Done_
 * Spring WebSocket 
 * Spring REST 
 * Accessing Twitter feeds 
