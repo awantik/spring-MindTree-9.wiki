@@ -57,3 +57,4 @@ Steps to Create SpringMVC Project
 * Services invokes DAO layer
 * DAO talks to hibernate
 * Hibernate talks to database.
+* After this, information is propagated from bottom to up. 
