@@ -10,10 +10,10 @@
 * Spring Boot MVC _Done_
 * Spring Boot MVC with JSP 
 * Spring Schedular, Batch _Done_
-* Spring WebSocket 
-* Spring REST 
-* Accessing Twitter feeds 
-* Spring JMS  
+* Spring REST _Done_
+* Spring JMS _Done_
+* Spring WebSocket _Done_
+* Accessing Twitter feeds _Done_
 * Spring Transaction 
 * Spring Caching 
 * Spring Security 
