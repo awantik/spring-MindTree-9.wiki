@@ -25,3 +25,20 @@
             <artifactId>jackson-databind</artifactId>
         </dependency>
     </dependencies>
+
+###Steps
+* @EnableJms on Application class
+* Create two beans in application class
+  - Create Listener Container Factory Bean - Servelet capable of listening messages
+  - Message converter bean - Serelize message to json
+
+###Configuring Listener
+* In a component class 
+
+    @JmsListener(destination = "mailbox", containerFactory = "myFactory")
+
+* The function following the above code is executed when a message have destination of mailbox
+* containerFactory is provided by listener container bean.
+
+  
+
