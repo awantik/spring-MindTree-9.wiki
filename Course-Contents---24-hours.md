@@ -14,10 +14,10 @@
 * Spring JMS _Done_
 * Spring WebSocket _Done_
 * Accessing Twitter feeds _Done_
-* Spring Transaction 
-* Spring Caching 
+* Spring Transaction _Done_
+* Spring Caching _Done_
 * Spring Security 
-* Spring JPA 
+* Spring JPA _Done_
 * Spring Validation 
 * Spring Data Binder
 * Spring Security Password in Database 
