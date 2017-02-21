@@ -1,3 +1,4 @@
+##General Guidelines
 ###General Guidelines for Assignments
 * Assignments are in general extension to any topic taught in the class.
 * Mostly work will be integrating multiple modules.
@@ -10,3 +11,7 @@
 * Minimizing XML usage & more emphasis on annotations.
 * Sensible Documentation
 * Naming convention
+
+##Project Specific Guidelines - Spring
+
+##Project Specific Guidelines - Hibernate
