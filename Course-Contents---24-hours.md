@@ -24,6 +24,7 @@
 * Interceptor
 
 * ---Additional Topics--
+* Spring Remoting
 * Spring WebFlow
 * Spring Expressions
 * Spring Exceptions
