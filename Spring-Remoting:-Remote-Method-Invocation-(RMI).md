@@ -8,11 +8,12 @@ JAX-WS – Java XML API for Web Services.
 In this first tutorial we look at Spring remoting using RMI. This is how it works – Spring creates a proxy that represents the actual remote bean. The proxy is created using RmiProxyFactoryBean. The proxy can be used as a normal Spring bean and the client code does not need to know that it is actually calling a remote method. Lets look at the important classes :
 
 ###org.springframework.aop.framework.ProxyFactory.RmiProxyFactoryBean 
-This class will be used by the client to create a proxy to connect to the remote service. This is a spring FactoryBean for creating RMI proxies. The proxied service is use a spring bean using the interface specified in the
-ServiceInterface
-property. The Remote service URL can be specified by the
-serviceUrl
-property.
+* This class will be used by the client to create a proxy to connect to the remote service. 
+* This is a spring FactoryBean for creating RMI proxies. The proxied service is use a spring bean using the interface specified in the ServiceInterface property. 
+* The Remote service URL can be specified by the serviceUrl property.
 
-##org.springframework.remoting.rmi.RmiServiceExporter 
-This class will be used by the server to create a remote service. The service can be accessed by plain RMI or spring proxy class created using RmiProxyFactoryBean as explain above. This class also supports exposing non-RMI services via RMI Invoker. Any Serializable java object can be transported between the client and the server.
+###org.springframework.remoting.rmi.RmiServiceExporter 
+* This class will be used by the server to create a remote service. 
+* The service can be accessed by plain RMI or spring proxy class created using RmiProxyFactoryBean as explain above. 
+* This class also supports exposing non-RMI services via RMI Invoker. 
+* Any Serializable java object can be transported between the client and the server.
