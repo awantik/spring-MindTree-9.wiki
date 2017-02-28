@@ -13,11 +13,11 @@
 
 ###Important classes
 * FlowHandlerMapping – This is a HandlerMapping that creates a URL from the ids registered in the flow registry. It returns a FlowHandler if a matching id is found in the flow registry.
-*FlowHandler – This is a controller helper that has the reference to the actual flow. It handles the execution of the flow, its outcomes and exceptions.
-*FlowHandlerAdapter – This is the HandlerAdapter for web flows. It delegates work to the mapped FlowHandler.
-*FlowExecutor – This is the central class of the Flow and is the facade for the actual flow. It manages creating of new flows or resuming existing flows. It is an entry into the Spring web flow system.
-*FlowDefinition – This class stores the definition of the flow. It contains the set of states that form part of the flow. Each flow has one start state.
-*FlowRegistry – This class contains all the flow definitions.
+* FlowHandler – This is a controller helper that has the reference to the actual flow. It handles the execution of the flow, its outcomes and exceptions.
+* FlowHandlerAdapter – This is the HandlerAdapter for web flows. It delegates work to the mapped FlowHandler.
+* FlowExecutor – This is the central class of the Flow and is the facade for the actual flow. It manages creating of new flows or resuming existing flows. It is an entry into the Spring web flow system.
+* FlowDefinition – This class stores the definition of the flow. It contains the set of states that form part of the flow. Each flow has one start state.
+* FlowRegistry – This class contains all the flow definitions.
 
 ###What are the different parts of a flow
 The web flow has three main parts – **States, Transition and Data.** 
@@ -43,3 +43,6 @@ Flow Data can be stored as variables that can be created using the ‘var’ ele
 * Request – Available during the life of a request in a flow
 * Flash – Available during the lifetime of a flow. However, once a state is rendered, the variable is cleared.
 * View – Available only during the lifetime of a view. Created when a view is created and destroyed once a view is destroyed
+
+###Application Flow
+![Program Flow](http://www.studytrails.com/resources/images/spring/springwebflow/diagram1.gif)
