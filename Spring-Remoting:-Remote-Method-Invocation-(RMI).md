@@ -25,3 +25,9 @@ This is how it works – Spring creates a proxy that represents the actual remot
 
 ###Application Flow 
 ![spring-rmi-flow](http://www.studytrails.com/resources/images/spring/springremotingrmi/diagram2.gif)
+
+* Client sends a message call
+* This message call is handled by an RMI Proxy created by RmiProxyFactoryBean
+* The RMI Proxy converts the call into a remote call over JRMP (Java Remote Method Protocol)
+* The RMI Service Adapter created by RmiServiceExporter intercepts the remote call over JRMP
+* It forwards the method call to Service
