@@ -28,6 +28,7 @@
 * Spring WebFlow
 * Spring Expressions
 * Spring Exceptions
+* Spring Angular Integration
 
 
 
