@@ -22,3 +22,6 @@ This is how it works – Spring creates a proxy that represents the actual remot
 * Any Serializable java object can be transported between the client and the server.
 
 ![spring-rmi](http://www.studytrails.com/resources/images/spring/springremotingrmi/diagram1.gif)
+
+###Application Flow 
+![spring-rmi-flow](http://www.studytrails.com/resources/images/spring/springremotingrmi/diagram2.gif)
