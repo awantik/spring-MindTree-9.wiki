@@ -20,3 +20,5 @@ This is how it works – Spring creates a proxy that represents the actual remot
 * The service can be accessed by plain RMI or spring proxy class created using RmiProxyFactoryBean as explain above. 
 * This class also supports exposing non-RMI services via RMI Invoker. 
 * Any Serializable java object can be transported between the client and the server.
+
+[spring-rmi](http://www.studytrails.com/resources/images/spring/springremotingrmi/diagram1.gif)
